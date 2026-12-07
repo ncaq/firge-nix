@@ -2,7 +2,7 @@
   description = "Firge - A programming font combining Fira Mono and Genshin Gothic";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
   };
 
   outputs =
@@ -11,7 +11,6 @@
       supportedSystems = [
         "aarch64-darwin"
         "aarch64-linux"
-        "x86_64-darwin"
         "x86_64-linux"
       ];
       forAllSystems = nixpkgs.lib.genAttrs supportedSystems;
